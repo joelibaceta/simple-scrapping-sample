@@ -1,0 +1,24 @@
+{
+  "scrape_date": "2026-12-02",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "La región Junín en alerta por deslizamientos que bloquean carreteras",
+      "link": "https://diariocorreo.pe/edicion/huancayo/la-region-junin-en-alerta-por-deslizamientos-en-carreteras-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Red criminal implicaría a 314 funcionarios del Ministerio Público",
+      "link": "https://diariocorreo.pe/politica/red-criminal-implica-a-314-funcionarios-del-ministerio-publico-noticia/",
+      "category": "Política",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "“Piden que C.S.La Libertad sirva de contingencia para hospital El Carmen”",
+      "link": "https://diariocorreo.pe/edicion/huancayo/piden-que-csla-libertad-sirva-de-contingencia-para-hospital-el-carmen-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-02"
+    }
+  ]
+}
