@@ -1,0 +1,18 @@
+{
+  "scrape_date": "2026-12-05",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "El Reinfo agoniza tras aprobarse Ley Mape",
+      "link": "https://diariocorreo.pe/politica/el-reinfo-agoniza-tras-aprobarse-ley-mape-noticia/",
+      "category": "Política",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Explosión e incendio en almacén de pirotécnicos desatan el pánico en Huancayo (VIDEO)",
+      "link": "https://diariocorreo.pe/edicion/huancayo/explosion-e-incendio-en-almacen-de-pirotecnicos-desatan-el-panico-en-huancayo-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-05"
+    }
+  ]
+}
