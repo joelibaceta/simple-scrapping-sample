@@ -1,0 +1,30 @@
+{
+  "scrape_date": "2026-12-08",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Defensa Civil advierte a las autoridades electas de Junín: “El gran reto será evitar construcciones informales”",
+      "link": "https://diariocorreo.pe/edicion/huancayo/junin-hay-grandes-retos-para-nuevas-autoridades-dice-defensa-civil-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "La Libertad: Joven muere acuchillado tras pelea con su amigo",
+      "link": "https://diariocorreo.pe/edicion/la-libertad/joven-muere-acuchillado-tras-pelea-con-su-amigo-la-libertad-peru-noticia/",
+      "category": "La Libertad",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Surf Fest Pro League: Perú conquista ocho categorías en la última fecha disputada en Señoritas",
+      "link": "https://diariocorreo.pe/deportes/surf-fest-pro-league-ultima-fecha-se-desarrollo-con-exito-en-playa-senoritas-sofia-mulanovich-surf-noticia/",
+      "category": "Deportes",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Universitario vs. Alianza Lima: quién es el favorito en la primera final de la Liga 1",
+      "link": "https://diariocorreo.pe/deportes/universitario-vs-alianza-lima-en-vivo-final-liga-1-ver-partido-u-alianza-canal-l1-max-directv-dgo-clasico-futbol-peruano-noticia/",
+      "category": "Deportes",
+      "date": "2026-12-08"
+    }
+  ]
+}
