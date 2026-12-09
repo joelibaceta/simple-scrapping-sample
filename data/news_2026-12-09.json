@@ -1,0 +1,18 @@
+{
+  "scrape_date": "2026-12-09",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Huancayo: una vida por un celular: tres matan por un iPhone",
+      "link": "https://diariocorreo.pe/edicion/huancayo/huancayo-una-vida-por-un-celular-tres-matan-por-un-iphone-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Joaquina, cantante y compositora: “El Latin Grammy me dio exposición, pero no dicta mi carrera” (Entrevista)",
+      "link": "https://diariocorreo.pe/espectaculos/joaquina-cantante-y-compositora-el-latin-grammy-me-dio-exposicion-pero-no-dicta-mi-carrera-noticia/",
+      "category": "Espectáculos",
+      "date": "2026-12-09"
+    }
+  ]
+}
