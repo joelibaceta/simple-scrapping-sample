@@ -1,0 +1,24 @@
+{
+  "scrape_date": "2026-12-10",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Junín: de 25 mil detenidos por diversos delitos, 1483 integraban 551 bandas",
+      "link": "https://diariocorreo.pe/edicion/huancayo/junin-de-25-mil-detenidos-por-diversos-delitos-1483-integraban-551-bandas-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Selva Central: Dos sometían a trabajos forzosos y sin pago a una adolescente",
+      "link": "https://diariocorreo.pe/edicion/huancayo/selva-central-dos-sometian-a-trabajos-forzosos-y-sin-pago-a-una-adolescente-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "El Niño presiona la inflación y el BCR subiría su tasa de interés",
+      "link": "https://diariocorreo.pe/economia/el-nino-presiona-la-inflacion-y-el-bcr-subiria-su-tasa-de-interes-noticia/",
+      "category": "Economía",
+      "date": "2026-12-10"
+    }
+  ]
+}
