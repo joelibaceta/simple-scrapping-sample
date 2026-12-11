@@ -1,0 +1,36 @@
+{
+  "scrape_date": "2026-12-11",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "Huancayo: Tras colapso del puente Arequipa anuncian cambio de vigas y continuación de la obra",
+      "link": "https://diariocorreo.pe/edicion/huancayo/huancayo-tras-colapso-del-puente-arequipa-anuncian-cambio-de-vigas-y-continuacion-de-la-obra-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Congreso suspende a Julián Pérez Mallqui por 120 días",
+      "link": "https://diariocorreo.pe/politica/congreso-suspende-a-julian-perez-mallqui-por-120-dias-noticia/",
+      "category": "Política",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "La Libertad: Detectan presencia de menores en minería ilegal",
+      "link": "https://diariocorreo.pe/edicion/la-libertad/detectan-presencia-de-menores-en-mineria-ilegal-la-libertad-peru-noticia/",
+      "category": "La Libertad",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Fenómeno del Niño y basura acumulada causará múltiples enfermedades",
+      "link": "https://diariocorreo.pe/edicion/huancayo/fenomeno-del-nino-y-basura-acumulada-causara-multiples-enfermedades-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "BCR decidió mantener su tasa de interés de referencia en 4.50% en diciembre",
+      "link": "https://diariocorreo.pe/economia/bcr-decidio-mantener-su-tasa-de-interes-de-referencia-en-450-en-diciembre-noticia/",
+      "category": "Economía",
+      "date": "2026-12-11"
+    }
+  ]
+}
