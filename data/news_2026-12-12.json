@@ -1,0 +1,18 @@
+{
+  "scrape_date": "2026-12-12",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Crimen en Pichanaqui: Probando el arma mató a su amigo",
+      "link": "https://diariocorreo.pe/edicion/huanuco/crimen-en-pichanaqui-probando-el-arma-mato-a-su-amigo-noticia/",
+      "category": "Edición",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "BCR: El impacto de los estragos de El Niño en la economía peruana sería 2% como mínimo",
+      "link": "https://diariocorreo.pe/economia/bcr-el-impacto-de-los-estragos-de-el-nino-en-la-economia-peruana-seria-2-como-minimo-noticia/",
+      "category": "Economía",
+      "date": "2026-12-12"
+    }
+  ]
+}
