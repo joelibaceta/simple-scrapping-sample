@@ -1,0 +1,30 @@
+{
+  "scrape_date": "2026-12-13",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "En Junín se registran 45 casos de sarampión en 5 provincias",
+      "link": "https://diariocorreo.pe/edicion/huancayo/en-junin-se-registran-45-casos-de-sarampion-en-5-provincias-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Sin rastro desde agosto: buscan a un huancaíno en Rusia",
+      "link": "https://diariocorreo.pe/edicion/huancayo/sin-rastro-desde-agosto-buscan-a-un-huancaino-en-rusia-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Junín y Pasco: lluvias colapsan drenajes y defensas ribereñas",
+      "link": "https://diariocorreo.pe/edicion/huancayo/junin-y-pasco-lluvias-colapsan-drenajes-y-defensas-riberenas-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Huancayo: Venden papa nativa a mitad de lo que cuesta en el mercado",
+      "link": "https://diariocorreo.pe/edicion/huancayo/huancayo-venden-papa-nativa-de-lo-que-cuesta-en-el-mercado-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-13"
+    }
+  ]
+}
