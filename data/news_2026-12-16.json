@@ -1,0 +1,36 @@
+{
+  "scrape_date": "2026-12-16",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "Intensa granizada afecta al sur de Huancayo dejando daños en viviendas y campos de cultivo",
+      "link": "https://diariocorreo.pe/edicion/huancayo/intensa-granizada-afecta-al-sur-de-huancayo-dejando-danos-en-viviendas-y-campos-de-cultivo-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Heber López: PJ a la espera de posible acuerdo entre defensa y Fiscalía",
+      "link": "https://diariocorreo.pe/politica/heber-lopez-pj-a-la-espera-de-posible-acuerdo-entre-defensa-y-fiscalia-noticia/",
+      "category": "Política",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Internarán hasta 12 años a menores que cometan sicariato",
+      "link": "https://diariocorreo.pe/politica/internaran-hasta-12-anos-a-menores-que-cometan-sicariato-noticia/",
+      "category": "Política",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Fenómeno de El Niño desaceleró el crecimiento de la economía peruana en octubre",
+      "link": "https://diariocorreo.pe/economia/fenomeno-de-el-nino-desacelero-el-crecimiento-de-la-economia-peruana-en-octubre-noticia/",
+      "category": "Economía",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "UNCP cambia de sede actividades de aniversario por toma del campus",
+      "link": "https://diariocorreo.pe/edicion/huancayo/uncp-cambia-de-sede-actividades-de-aniversario-por-toma-del-campus-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-16"
+    }
+  ]
+}
