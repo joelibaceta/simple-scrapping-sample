@@ -1,0 +1,30 @@
+{
+  "scrape_date": "2026-12-19",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Martín Vizcarra no saldrá de prisión hasta el 2039",
+      "link": "https://diariocorreo.pe/politica/martin-vizcarra-no-saldra-de-prision-hasta-el-2039-noticia/",
+      "category": "Política",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "A 21 asciende el número de víctimas del deslizamiento en Huancavelica",
+      "link": "https://diariocorreo.pe/edicion/a-21-asciende-el-numero-de-victimas-del-deslizamiento-en-huancavelica-noticia/",
+      "category": "Edición",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Julio Velarde: Preocupa que el alza de precios contamine a la economía",
+      "link": "https://diariocorreo.pe/economia/julio-velarde-preocupa-que-el-alza-de-precios-contamine-a-la-economia-noticia/",
+      "category": "Economía",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Industria alimentaria y hotelera enfrenta retos de rentabilidad hacia 2027",
+      "link": "https://diariocorreo.pe/economia/industria-alimentaria-y-hotelera-enfrenta-retos-de-rentabilidad-hacia-2027-noticia/",
+      "category": "Economía",
+      "date": "2026-12-19"
+    }
+  ]
+}
