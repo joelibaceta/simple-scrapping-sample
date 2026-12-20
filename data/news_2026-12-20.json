@@ -1,0 +1,18 @@
+{
+  "scrape_date": "2026-12-20",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Martín Vizcarra: Congreso tiene pendiente caso “Pruebas rápidas”",
+      "link": "https://diariocorreo.pe/politica/martin-vizcarra-congreso-tiene-pendiente-caso-pruebas-rapidas-noticia/",
+      "category": "Política",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Rescate en Ascensión: ‘India’ y ‘Jazz’, los héroes de cuatro patas y con olfato vital",
+      "link": "https://diariocorreo.pe/edicion/huanuco/rescate-en-ascension-india-y-jazz-los-heroes-de-cuatro-patas-y-con-olfato-vital-noticia/",
+      "category": "Huánuco",
+      "date": "2026-12-20"
+    }
+  ]
+}
