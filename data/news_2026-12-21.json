@@ -1,0 +1,30 @@
+{
+  "scrape_date": "2026-12-21",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Huancayo: Aumentarán serenos para vigilar las calles en Navidad y Año Nuevo",
+      "link": "https://diariocorreo.pe/edicion/huancayo/huancayo-mas-serenos-para-vigilar-en-navidad-y-ano-nuevo-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Las municipalidades y regiones dejarán de invertir S/ 11,564 millones en 2026",
+      "link": "https://diariocorreo.pe/economia/las-municipalidades-y-regiones-dejaran-de-invertir-s-11564-millones-en-2026-noticia/",
+      "category": "Economía",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Chavimochic III: tras diez años, reanudarán obras",
+      "link": "https://diariocorreo.pe/edicion/la-libertad/chavimochic-iii-tras-diez-anos-reanudaran-obras-la-libertad-peru-noticia/",
+      "category": "La Libertad",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "General de la PNP investigado por presuntos vínculos con la minería ilegal: Chats revelarían coordinaciones",
+      "link": "https://diariocorreo.pe/edicion/lima/general-de-la-pnp-investigado-por-presuntos-vinculos-con-la-mineria-ilegal-chats-revelarian-coordinaciones-noticia/",
+      "category": "Lima",
+      "date": "2026-12-21"
+    }
+  ]
+}
