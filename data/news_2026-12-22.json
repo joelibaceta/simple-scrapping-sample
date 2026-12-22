@@ -1,0 +1,30 @@
+{
+  "scrape_date": "2026-12-22",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Huancayo: “Laya Wasi“ da vida al nacimiento de Jesús (FOTOS Y VIDEO)",
+      "link": "https://diariocorreo.pe/edicion/huancayo/huancayo-laya-wasi-da-vida-al-nacimiento-de-jesus-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Huancayo: universitaria termina con fractura craneal tras caerle concreto de iglesia",
+      "link": "https://diariocorreo.pe/edicion/huancayo/huancayo-universitaria-termina-con-fractura-craneal-tras-caerle-concreto-de-iglesia-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Multas de hasta 1 UIT a vallas publicitarias informales en Huancayo",
+      "link": "https://diariocorreo.pe/edicion/huancayo/multas-de-hasta-1-uit-a-vallas-publicitarias-informales-en-huancayo-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fenómeno El Niño: La inflación superará el 7% en febrero próximo",
+      "link": "https://diariocorreo.pe/economia/fenomeno-el-nino-la-inflacion-superara-el-7-en-febrero-proximo-noticia/",
+      "category": "Economía",
+      "date": "2026-12-22"
+    }
+  ]
+}
