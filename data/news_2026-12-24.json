@@ -1,0 +1,30 @@
+{
+  "scrape_date": "2026-12-24",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Ferias navideñas en Huancayo son bombas de tiempo por instalaciones eléctricas informales",
+      "link": "https://diariocorreo.pe/edicion/huancayo/ferias-navidenas-son-bombas-de-tiempo-afirma-funcionario-de-electrocentro-noticia/",
+      "category": "Huancayo",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Fiscalía acusa a Susana Villarán, Jorge Nieto y Anel Townsend",
+      "link": "https://diariocorreo.pe/politica/fiscalia-acusa-a-susana-villaran-jorge-nieto-y-anel-townsend-noticia/",
+      "category": "Política",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Interbank: Intento de ciberataque obligó a suspender sus canales de atención",
+      "link": "https://diariocorreo.pe/economia/interbank-intento-de-ciberataque-obligo-a-suspender-sus-canales-de-atencion-noticia/",
+      "category": "Economía",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Con la presencia de Martín Hidalgo: Grupo Eco Plaza asume control del club CNI",
+      "link": "https://diariocorreo.pe/deportes/liga-2-martin-hidalgo-sera-gerente-deportivo-del-cni-iquitos-bajo-direccion-del-grupo-eco-plaza-futbol-peruano-segunda-division-noticia/",
+      "category": "Deportes",
+      "date": "2026-12-24"
+    }
+  ]
+}
